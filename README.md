@@ -1,4 +1,4 @@
-# Meowdoku para KOReader 🐱
+# MiauDoku para KOReader 🐱
 
 Un jueguito de lógica con gatitos para tu lector con [KOReader](https://koreader.rocks/):
 coloca **un gatito en cada fila, cada columna y cada región de color**,
@@ -40,23 +40,23 @@ sin que dos gatitos se toquen, ni siquiera en diagonal.
 
 Si tienes instalado el plugin
 [AppStore](https://github.com/omer-faruq/appstore.koplugin), busca
-**Meowdoku** en la tienda y pulsa instalar. Las actualizaciones te
+**MiauDoku** en la tienda y pulsa instalar. Las actualizaciones te
 llegarán por el mismo sitio.
 
 ### Manual
 
-1. Descarga `meowdoku.koplugin.zip` de la última
+1. Descarga `miaudoku.koplugin.zip` de la última
    [release](../../releases) y descomprímelo.
-2. Copia la carpeta `meowdoku.koplugin` dentro de la carpeta
+2. Copia la carpeta `miaudoku.koplugin` dentro de la carpeta
    `koreader/plugins/` de tu lector.
-3. Reinicia KOReader y abre **Meowdoku** desde el menú de herramientas.
+3. Reinicia KOReader y abre **MiauDoku** desde el menú de herramientas.
 
 Tu partida y tus estadísticas se guardan en
-`koreader/settings/meowdoku.lua`, así que actualizar el plugin no las borra.
+`koreader/settings/miaudoku.lua`, así que actualizar el plugin no las borra.
 
 ## Donaciones ☕
 
-Meowdoku es gratis y de código abierto. Si te gusta y quieres invitarme
+MiauDoku es gratis y de código abierto. Si te gusta y quieres invitarme
 a un café, puedes hacerlo en Ko-fi:
 
 **[ko-fi.com/zoireth](https://ko-fi.com/zoireth)**
@@ -67,7 +67,7 @@ a un café, puedes hacerlo en Ko-fi:
 
 ---
 
-# Meowdoku for KOReader 🐱 (English)
+# MiauDoku for KOReader 🐱 (English)
 
 A cute logic puzzle for your e-reader running [KOReader](https://koreader.rocks/):
 place **one cat in every row, column and coloured region**, with no two
@@ -82,12 +82,12 @@ Every puzzle has a **unique solution**.
   correct-cat corner ✓, a "wrong cat?" hint that flags a misplaced cat
   with a corner ×, and automatic saving. No animations.
 
-**Install:** search for **Meowdoku** in the KOReader
+**Install:** search for **MiauDoku** in the KOReader
 [AppStore plugin](https://github.com/omer-faruq/appstore.koplugin), or
-download `meowdoku.koplugin.zip` from [Releases](../../releases), unzip it
-and copy `meowdoku.koplugin` into `koreader/plugins/`, then restart KOReader.
+download `miaudoku.koplugin.zip` from [Releases](../../releases), unzip it
+and copy `miaudoku.koplugin` into `koreader/plugins/`, then restart KOReader.
 
-**Donations:** Meowdoku is free and open source. If you enjoy it, you can
+**Donations:** MiauDoku is free and open source. If you enjoy it, you can
 buy me a coffee on Ko-fi: **[ko-fi.com/zoireth](https://ko-fi.com/zoireth)**
 
 **License:** [AGPL-3.0](LICENSE), same as KOReader.

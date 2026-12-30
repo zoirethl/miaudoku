@@ -59,7 +59,7 @@ Tu partida y tus estadísticas se guardan en
 Meowdoku es gratis y de código abierto. Si te gusta y quieres invitarme
 a un café, puedes hacerlo en Ko-fi:
 
-**[ko-fi.com/KO-FI-LINK](https://ko-fi.com/KO-FI-LINK)** <!-- TODO: enlace real -->
+**[ko-fi.com/zoireth](https://ko-fi.com/zoireth)**
 
 ## Licencia
 
@@ -88,6 +88,6 @@ download `meowdoku.koplugin.zip` from [Releases](../../releases), unzip it
 and copy `meowdoku.koplugin` into `koreader/plugins/`, then restart KOReader.
 
 **Donations:** Meowdoku is free and open source. If you enjoy it, you can
-buy me a coffee on Ko-fi: **[ko-fi.com/KO-FI-LINK](https://ko-fi.com/KO-FI-LINK)**
+buy me a coffee on Ko-fi: **[ko-fi.com/zoireth](https://ko-fi.com/zoireth)**
 
 **License:** [AGPL-3.0](LICENSE), same as KOReader.

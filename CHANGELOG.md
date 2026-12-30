@@ -2,7 +2,8 @@
 
 ## v1.0.0 — 2026-12-30
 
-Primera versión para KOReader.
+Primera versión para KOReader. El juego se llama **MiauDoku**
+(antes Meowdoku); la partida guardada se migra automáticamente.
 
 - 440 puzles con solución única: Fácil 6×6, Normal 7×7, Difícil 8×8,
   Experto 9×9, Maestro 10×10 (80 cada uno) y Leyenda 11×11 (40).

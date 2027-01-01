@@ -106,7 +106,7 @@ Tu partida y tus estadísticas se guardan en
 MiauDoku es gratis y de código abierto. Si te gusta y quieres invitarme
 a un café, puedes hacerlo en Ko-fi:
 
-**[ko-fi.com/zoireth](https://ko-fi.com/zoireth)**
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/P5P6YPR4G)
 
 ## Licencia
 
@@ -180,6 +180,6 @@ show it yet, refresh its catalog — new repositories can take a while
 to be indexed.
 
 **Donations:** MiauDoku is free and open source. If you enjoy it, you can
-buy me a coffee on Ko-fi: **[ko-fi.com/zoireth](https://ko-fi.com/zoireth)**
+buy me a coffee on Ko-fi: [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/P5P6YPR4G)
 
 **License:** [AGPL-3.0](LICENSE), same as KOReader.

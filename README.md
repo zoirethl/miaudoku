@@ -1,5 +1,7 @@
 # MiauDoku para KOReader 🐱
 
+[![Descargas](https://img.shields.io/github/downloads/zoirethl/miaudoku/total?label=descargas&color=ff69b4)](https://github.com/zoirethl/miaudoku/releases)
+
 > **Versión alpha** — probada en un PocketBook Verse Pro Color.
 > Buscamos personas que la prueben en otros lectores (Kobo, Kindle con
 > KOReader, otros PocketBook, Android…) y nos cuenten qué tal va.
